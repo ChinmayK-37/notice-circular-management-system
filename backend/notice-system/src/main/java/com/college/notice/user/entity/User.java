@@ -35,6 +35,7 @@ public class User {
     private Integer year;
     private String section;
 
+    @Column(nullable = false)
     private Boolean isActive = true;
 
     private LocalDateTime createdAt;
